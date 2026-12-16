@@ -5,6 +5,10 @@ A programmable desk control surface built on an ESP32-S3. A 4-inch touchscreen, 
 ![86Deck running on my desk](images/86deck-on-desk.jpg)
 *86Deck on my desk: the app mixer, the song playing with album art, the date, and live audio level meters.*
 
+https://github.com/user-attachments/assets/d3a598ad-997a-4332-89db-cc75ba1bbbb1
+
+*Changing the deck's layout live from the 86 Studio app.*
+
 > **About the source code:** 86Deck is being developed as a product, so its firmware, app and PCB files are kept private. I am happy to walk through the design in an interview.
 
 ## What I built
