@@ -17,7 +17,7 @@ https://github.com/user-attachments/assets/d3a598ad-997a-4332-89db-cc75ba1bbbb1
 - **Enclosure** modeled in Onshape for 3D printing.
 - **Bring-up and testing** of every firmware release on the ESP32-S3 board, including performance measurements.
 - **Debugging** of a boot loop found during bring-up.
-- **Firmware and desktop app**, developed with AI-assisted coding using Claude.
+- **Firmware and desktop app**, written from my requirements.
 
 ## Hardware
 
@@ -61,7 +61,7 @@ During bring-up the board went into a boot loop. The core dump showed the displa
 ![86 Studio overview page](images/86studio_overview.png)
 *86 Studio, the Windows companion app, showing a preview of the deck's dashboard, keys and encoder.*
 
-The device firmware is written in C on ESP-IDF 5.5 with FreeRTOS and LVGL 9. The 86 Studio app is written in C# with WPF on .NET 10. Both were written with Claude from my requirements, and I tested them on the hardware. Features:
+The device firmware is written in C on ESP-IDF 5.5 with FreeRTOS and LVGL 9. The 86 Studio app is written in C# with WPF on .NET 10. I tested them on the hardware. Features:
 
 - Per-app volume control with an on-screen mixer, media info with album art, and CPU and GPU gauges.
 - Customizable themes, layouts, macros and profiles.
