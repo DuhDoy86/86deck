@@ -5,8 +5,8 @@ A programmable desk control surface built on an ESP32-S3. A 4-inch touchscreen, 
 ![Finished 86Deck with keycaps and knobs on my desk](images/86deck-finished.jpg)
 *The finished 86Deck: custom PCB, 3D-printed case, and a headphone DAC built into the base.*
 
-![Pressing keys on the 86Deck to change pages](images/86deck-keys.gif)
-*Changing pages with the keys.*
+![Pressing keys on the 86Deck to change pages](images/86deck-pages.webp)
+*Changing pages with the keys. [Watch as video](images/86deck-pages.mp4)*
 
 https://github.com/user-attachments/assets/d3a598ad-997a-4332-89db-cc75ba1bbbb1
 
@@ -75,14 +75,20 @@ During bring-up the board went into a boot loop. The core dump showed the displa
 ![Dashboard with keys, GPU, memory, CPU, music and a visualizer](images/86deck-dashboard.jpg)
 *A dashboard page: key labels, GPU, memory and CPU, the song playing, and a visualizer.*
 
-![Two visualizers on one page](images/86deck-visualizer.jpg)
-*Two audio visualizers on one page.*
+![Switching to a page with two audio visualizers](images/86deck-visualizers.webp)
+*Key labels on the screen, then two audio visualizers on one page. [Watch as video](images/86deck-visualizers.mp4)*
+
+![24 of the audio visualizer styles](images/86deck-visualizer-styles.png)
+*24 of the 85 visualizer styles, drawn on a PC by the deck's own screen code.*
 
 ![An earlier prototype showing the mixer](images/86deck-on-desk.jpg)
 *An earlier prototype: the app mixer, album art, the date and live audio level meters.*
 
 ![86 Studio overview page](images/86studio_overview.png)
-*86 Studio, the Windows companion app, showing a preview of the deck's dashboard, keys and encoder.*
+*86 Studio, the Windows companion app: the deck's screen, keys and knobs, with a simulated deck.*
+
+![Display Studio page editor](images/86studio-display-studio.png)
+*Display Studio, where the touchscreen pages are designed.*
 
 The device firmware is written in C on ESP-IDF 5.5 with FreeRTOS and LVGL 9. The 86 Studio app is written in C# with WPF on .NET 10. Features:
 
