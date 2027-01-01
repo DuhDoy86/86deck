@@ -6,7 +6,7 @@ A programmable desk control surface built on an ESP32-S3. A 4-inch touchscreen, 
 *The finished 86Deck: custom PCB, 3D-printed case, and a headphone DAC built into the base.*
 
 ![Pressing keys on the 86Deck to change pages](images/86deck-pages.webp)
-*Changing pages with the keys. [Watch as video](images/86deck-pages.mp4)*
+*Changing pages with the keys.*
 
 https://github.com/user-attachments/assets/d3a598ad-997a-4332-89db-cc75ba1bbbb1
 
@@ -76,7 +76,7 @@ During bring-up the board went into a boot loop. The core dump showed the displa
 *A dashboard page: key labels, GPU, memory and CPU, the song playing, and a visualizer.*
 
 ![Switching to a page with two audio visualizers](images/86deck-visualizers.webp)
-*Key labels on the screen, then two audio visualizers on one page. [Watch as video](images/86deck-visualizers.mp4)*
+*Key labels on the screen, then two audio visualizers on one page.*
 
 ![24 of the audio visualizer styles](images/86deck-visualizer-styles.png)
 *24 of the 85 visualizer styles, drawn on a PC by the deck's own screen code.*
